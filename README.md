@@ -20,7 +20,7 @@ A promotional website for the original dystopian sci-fi film *Cloud Runner*.
 - [Validation](#validation)
 - [Credits, Attribution & Ownership](#credits-attribution--ownership)
 - [Declaration of Use of AI](#declaration-of-use-of-ai)
-- [Future Features](#future-features)
+- [Future Features & Accessibility](#future-features--accessibility)
   
 ## Purpose & User Stories
 
@@ -253,10 +253,17 @@ Audited in Chrome DevTools (Incognito) against the live GitHub Pages site, compa
 - **Development & Documentation Support:** **GitHub Copilot** (VS Code *Ask* mode) and **Google Gemini** were used for consultative troubleshooting, CSS/validation/Lighthouse checks, and README organization.
 - **Author Responsibility:** All HTML, CSS, Bootstrap integration, testing, and final commits were reviewed and verified by the author.
 
-## Future Features
+## Future Features & Accessibility
 
-Planned enhancements and future expansions for *Cloud Runner* beyond the initial promotional release:
+Planned UI refinements, accessibility improvements aligned with **WCAG 2.1 Level AA** guidelines, and future expansions for *Cloud Runner*:
 
+### Near-Term UI & Accessibility Improvements
+- **Text Contrast & Media Overlays:** Strengthening contrast scrims behind hero, banner, and gallery text over imagery/video (`index.html`, `gallery.html`, `music.html`) and auditing link/button contrast against `#101416` and `#82bdca` accents.
+- **Keyboard Navigation & Focus States:** Ensuring clear `:focus-visible` outlines, logical tab order, accessible names (`aria-label`), and proper `Escape`/focus handling on interactive controls and upcoming overlays.
+- **Responsive Layout & Mobile Media:** Swapping mobile video backgrounds on `index.html` for tailored static images, refining gallery mobile overlays and card spacing, and using mobile-suited header images on `gallery.html` and `updates.html` while checking text resize and reflow.
+- **Audio Player & Drawer:** Adding an accessible audio player for *"Skybound"* on `music.html`, a smooth-scroll arrow button and tagline hover accent on `index.html`, and a dismissible bottom "Get Updates" drawer.
+
+### Future Release & Soundtrack Expansions
 - **Interactive Dropdown Button on Home (`index.html`):** Add a clean dropdown menu on the home page for quick jumping to sections or screening/release options without cluttering the top navigation bar.
 - **Ticket Booking Form at Launch:** Introduce a dedicated ticket booking flow and screening finder once *Cloud Runner* approaches its theatrical release window.
 - **Official Music Video Showcase:** Embed or feature the official *"Skybound"* music video alongside visual teasers and behind-the-scenes clips.
